@@ -48,7 +48,21 @@ namespace TeamGitLab
 
         static void ShowStudents()
         {
-            Console.WriteLine("Функция еще не реализована.");
+            Console.WriteLine("--- Список студентов ---");
+
+            if (students.Count == 0)
+            {
+                Console.WriteLine("Список пуст.");
+            }
+            else
+            {
+                foreach (string student in students)
+                {
+                    Console.WriteLine("- " + student);
+                }
+            }
+
+            Console.WriteLine("------------------------");
         }
     }
 }
