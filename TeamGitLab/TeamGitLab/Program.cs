@@ -43,7 +43,12 @@ namespace TeamGitLab
 
         static void AddStudent()
         {
-            Console.WriteLine("Функция еще не реализована.");
+            Console.Write("Введите ФИО студента: ");
+            string name = Console.ReadLine();
+
+            students.Add(name);
+
+            Console.WriteLine($"Студент {name} успешно добавлен!");
         }
 
         static void ShowStudents()
